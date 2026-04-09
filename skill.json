@@ -1,0 +1,23 @@
+{
+  "name": "airtest-auto-generator",
+  "version": "2.0.0",
+  "description": "AirTest 自动化测试脚本生成器 - 支持需求文档/截图/步骤转换为完整测试脚本",
+  "author": "Sisyphus",
+  "trigger": [
+    "airtest 脚本生成",
+    "自动化测试脚本",
+    "app测试脚本",
+    "手机自动化",
+    "需求转脚本",
+    "截图转脚本",
+    "手工转自动化"
+  ],
+  "capabilities": [
+    "需求文档解析生成脚本",
+    "截图识别元素生成脚本",
+    "测试步骤转换为脚本",
+    "完整测试脚本框架生成",
+    "测试报告自动生成"
+  ],
+  "category": "testing"
+}
